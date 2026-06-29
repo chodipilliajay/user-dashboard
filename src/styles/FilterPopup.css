@@ -1,0 +1,27 @@
+.filter-popup {
+  background: var(--surface);
+  border-radius: 14px;
+  width: 360px;
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+}
+
+.filter-header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border);
+}
+.filter-header h3 { font-size: 16px; font-weight: 600; }
+.filter-close { background: none; border: none; cursor: pointer; font-size: 16px; color: var(--text-muted); }
+
+.filter-body {
+  padding: 20px;
+  display: flex; flex-direction: column; gap: 14px;
+}
+.filter-body label { font-size: 13px; font-weight: 500; color: var(--text-muted); margin-bottom: 4px; display: block; }
+
+.filter-footer {
+  display: flex; gap: 10px; justify-content: flex-end;
+  padding: 16px 20px;
+  border-top: 1px solid var(--border);
+}
